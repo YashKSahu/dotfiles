@@ -57,10 +57,10 @@ preset = 'qwerty'
 # ------------------------------------------
 
 [gaps]
-inner.horizontal = 8
-inner.vertical   = 8
+inner.horizontal = 6
+inner.vertical   = 6
 
-outer.top    = 5
+outer.top    = 2
 outer.bottom = 8
 outer.left   = 8
 outer.right  = 8
@@ -88,10 +88,10 @@ outer.right  = 8
 #'''
 alt-enter = 'exec-and-forget open -a Terminal ~'
 
-alt-shift-f = 'exec-and-forget open -a Firefox'
+alt-shift-f = 'exec-and-forget open -a Zen'
 alt-shift-v = 'exec-and-forget open -a "Visual Studio Code"'
 alt-shift-z = 'exec-and-forget open -a Zotero'
-alt-shift-t = 'exec-and-forget open -a Finder'
+alt-shift-t = 'exec-and-forget open -a "Nimble Commander"'
 
 # ------------------------------------------
 # Window Management

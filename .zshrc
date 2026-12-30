@@ -96,3 +96,6 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+export PATH=/opt/homebrew/opt/ffmpeg-full/bin:$PATH
+export DYLD_LIBRARY_PATH="/opt/homebrew/lib"
+export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig:/opt/homebrew/share/pkgconfig"

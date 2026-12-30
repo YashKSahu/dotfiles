@@ -1,0 +1,4 @@
+
+# secrets
+.config/rclone/
+launchagents/com.user.rclone-zotero-webdav.plist
